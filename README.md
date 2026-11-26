@@ -1,7 +1,7 @@
 # Robot Rescue
+# Grid Tactics
 
-An interactive pathfinding project that compares Breadth-First Search (BFS)
-and Dijkstra's algorithm on an editable grid.
+[🎮 Play Grid Tactics — Live Demo](https://tanya-36-saurabh.github.io/grid-tactics/frontend/)
 
 ## Run locally on Windows
 
